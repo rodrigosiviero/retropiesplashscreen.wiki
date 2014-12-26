@@ -1,6 +1,17 @@
 Here are all custom splashscreens on the project, they are all copied over the internet, if you have any copyright problems let me know.
 
-
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/3dbmo/9okEfSd.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/blowme/nintendo_entertainment_system_cartridge_nes_game_console_nostalgia_retro_games_wallpaper-29174.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/bmowantstoplay/404098-adventure-time-bmo-wallpaper.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/excitebike/meh.ro6166.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/megaman/Retro-Game-Wallpaper-1080P-Hd-Cool-7-HD-Wallpapers.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/nintendo-chars/3-nintendo-wallpaper.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/readytobrawl/30664.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/sega-chars/280167_Papel-de-Parede-Jogos-de-Mega-Drive_1920x1200.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/smww/super-mario-world-adventure-entertainment-fun-game-mario-nintendo-snes-videogame-world.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/snes-chars/1895159.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/snes-controller/e272e276b9ba490b766959b6c357e99a_large.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/snes/27889_1_other_video_games_snes.jpg | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/badenough/Bad_dudes_8_bit_wallpaper.jpg | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/beware-invasion/space-invaders-beware-the-invasion-wallpaper-arcade-classic.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/chrono/42223_chrono_trigger.jpg | height = 170px ]]
