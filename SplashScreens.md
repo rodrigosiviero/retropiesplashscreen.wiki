@@ -1,5 +1,9 @@
 Here are all custom splashscreens on the project, they are all copied over the internet, if you have any copyright problems let me know.
 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/b6de658e1be385a95a30997d95a08cdfdbfa8a3a/splashscreens/ryuxsplash/splashscreen.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/b6de658e1be385a95a30997d95a08cdfdbfa8a3a/splashscreens/mkdirzxspec/goto10.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/b6de658e1be385a95a30997d95a08cdfdbfa8a3a/splashscreens/mkdirspeccy/loadquotesquotes.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/b6de658e1be385a95a30997d95a08cdfdbfa8a3a/splashscreens/mariobullet/shawnsplashscreen.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/retropiestripes/consolestripe.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/3dbmo/9okEfSd.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/blowme/nintendo_entertainment_system_cartridge_nes_game_console_nostalgia_retro_games_wallpaper-29174.png | height = 170px ]]
