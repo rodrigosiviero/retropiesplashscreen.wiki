@@ -1,5 +1,6 @@
 Here are all custom splashscreens on the project, they are all copied over the internet, if you have any copyright problems let me know.
 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/retropiestripes/consolestripe.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/3dbmo/9okEfSd.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/blowme/nintendo_entertainment_system_cartridge_nes_game_console_nostalgia_retro_games_wallpaper-29174.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/bmowantstoplay/404098-adventure-time-bmo-wallpaper.jpg | height = 170px ]]
