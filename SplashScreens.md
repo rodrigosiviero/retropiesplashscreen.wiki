@@ -1,5 +1,8 @@
 Here are all custom splashscreens on the project, they are all copied over the internet, if you have any copyright problems let me know.
 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/268d9318a839d89bb081efb77edfc5cbc9a327ac/splashscreens/monochrome-0415/TER.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/268d9318a839d89bb081efb77edfc5cbc9a327ac/splashscreens/legendofretropie-0415/194125splashscreen.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/268d9318a839d89bb081efb77edfc5cbc9a327ac/splashscreens/dragonberry-0415/8bit-dragonberry1.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/b6de658e1be385a95a30997d95a08cdfdbfa8a3a/splashscreens/ryuxsplash/splashscreen.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/b6de658e1be385a95a30997d95a08cdfdbfa8a3a/splashscreens/mkdirzxspec/goto10.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/b6de658e1be385a95a30997d95a08cdfdbfa8a3a/splashscreens/mkdirspeccy/loadquotesquotes.png | height = 170px ]]
