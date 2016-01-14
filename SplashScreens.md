@@ -30,8 +30,7 @@ Here are all custom splashscreens on the project, they are all copied over the i
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/sonic-rpi/sonic-rpi.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/SonicRetroPie/sonicretropie.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/super-retropie-2/superretropie.jpg | height = 170px ]]
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/supermeatpi/superretropieboy.png | height = 170px ]]
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/zelda/zeldaSplash.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/supermeatpi/superretropieboy.png | height = 170px ]][[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/zelda/zeldaSplash.jpg | height = 170px ]]
 ------
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/268d9318a839d89bb081efb77edfc5cbc9a327ac/splashscreens/monochrome-0415/TER.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/268d9318a839d89bb081efb77edfc5cbc9a327ac/splashscreens/legendofretropie-0415/194125splashscreen.png | height = 170px ]]
