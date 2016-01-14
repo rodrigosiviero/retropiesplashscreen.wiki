@@ -1,4 +1,4 @@
-Here are all custom splashscreens on the project, they are all copied over the internet, if you have any copyright problems let me know.
+Here are all custom splashscreens on the project, they are all copied from the internet, if you have any copyright problems let me know.
 ------------
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-earthbound/Earthbound-splash-screen.jpg | height = 170px ]] 
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/tpr70-donkeykong/RetroPie_Screen.jpg | height = 170px ]]
