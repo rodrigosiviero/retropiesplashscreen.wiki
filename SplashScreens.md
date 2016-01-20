@@ -1,5 +1,13 @@
 Here are all custom splashscreens on the project, they are all copied from the internet, if you have any copyright problems let me know.
 ------------
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-mother3/Mother-3.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-secretofmana/secret_of_mana-1.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-superretropie2/505.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-undertale/undertale.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-ghoulsngoblins/Ghouls-N-Goblins.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-superretropieworld/SuperRetroPieWorld.png | height = 170px ]]
+
+-------
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-earthbound/Earthbound-splash-screen.jpg | height = 170px ]] 
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/tpr70-donkeykong/RetroPie_Screen.jpg | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/control_it/control_it.png | height = 170px ]] 
