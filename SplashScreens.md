@@ -1,5 +1,19 @@
 Here are all custom splashscreens on the project, they are all copied from the internet, if you have any copyright problems let me know.
 ------------
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-breathoffire/breath.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-castlevania/CastleVania.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-contra/Contra-0.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-doom/Doom.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-duck/DUCK-HUNT.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-ff1/ff.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-monkeyisland/monkey.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-princeofpersia/prince.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-wolfenstein/wolf.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-castle4/cqgRQWH.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-earthworm/NmkuPWs.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-revengeshinobi/n4o7tC4.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-tetris/Vyznfwc.png | height = 170px ]]
+-------
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-mother3/Mother-3.jpg | height = 170px ]] 
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-secretofmana/secret_of_mana-1.jpg | height = 170px ]] 
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-superretropie2/505.jpg | height = 170px ]] 
