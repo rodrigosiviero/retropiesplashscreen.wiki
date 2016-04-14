@@ -1,5 +1,12 @@
-Here are all custom splashscreens on the project, they are all copied from the internet, if you have any copyright problems let me know.
+**# Screenshots are broken right now due rename of the files, I'll get it working as soon as possible.**
 ------------
+
+
+Here are all custom splashscreens on the project, they are all copied from the internet, if you have any copyright problems let me know.
+
+
+
+
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-breathoffire/breath.jpg | height = 170px ]] 
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-castlevania/CastleVania.jpg | height = 170px ]] 
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-contra/Contra-0.jpg | height = 170px ]] 
