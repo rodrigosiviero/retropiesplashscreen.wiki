@@ -1,41 +1,37 @@
-**# Screenshots are broken right now due rename of the files, I'll get it working as soon as possible.**
-------------
-
-
-Here are all custom splashscreens on the project, they are all copied from the internet, if you have any copyright problems let me know.
+####Here are all custom splashscreens on the project, they are all copied from the internet, if you have any copyright problems let me know.
 
 
 
 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-breathoffire/breath.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-castlevania/CastleVania.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-contra/Contra-0.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-doom/Doom.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-duck/DUCK-HUNT.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-ff1/ff.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-monkeyisland/monkey.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-princeofpersia/prince.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-wolfenstein/wolf.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-castle4/cqgRQWH.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-earthworm/NmkuPWs.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-revengeshinobi/n4o7tC4.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-tetris/Vyznfwc.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-breath-of-fire/lilbud-breath-of-fire.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-castlevania/lilbud-castlevania.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-contra/lilbud-contra.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-doom/lilbud-doom.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-duck/lilbud-duck.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-ff1/lilbud-ff1.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-monkey-island/lilbud-monkey-island.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-prince-of-persia/lilbud-prince-of-persia.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-wolfenstein/lilbud-wolfenstein.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-castle-4/rookervik-castle-4.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-earthworm/rookervik-earthworm.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-revenge-shinobi/rookervik-revenge-shinobi.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-tetris/rookervik-tetris.png | height = 170px ]]
 -------
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-mother3/Mother-3.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-secretofmana/secret_of_mana-1.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-superretropie2/505.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-undertale/undertale.jpg | height = 170px ]]
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-ghoulsngoblins/Ghouls-N-Goblins.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-superretropieworld/SuperRetroPieWorld.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-mother-3/lilbud-mother-3.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-secret-of-mana/lilbud-secret-of-mana.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-super-retropie-2/lilbud-super-retropie-2.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-undertale/lilbud-undertale.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-ghouls-n-goblins/rookervik-ghouls-n-goblins.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/rookervik-super-mario-world/rookervik-super-mario-world.png | height = 170px ]]
 
 -------
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-earthbound/Earthbound-splash-screen.jpg | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/tpr70-donkeykong/RetroPie_Screen.jpg | height = 170px ]]
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/control_it/control_it.png | height = 170px ]] 
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lego-pi/lego-pi.png | height = 170px ]]
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/mario-nes/mario-nes-splash-screen.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/lilbud-earthbound/lilbud-earthbound.jpg | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/tpr70-donkeykong/tpr70-donkeykong.jpg | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/taalas-control_it/taalas-control_it.png | height = 170px ]] 
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/flickcorp-lego-pi/flickcorp-lego-pi.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/mario-nes/mario-nes.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/nessplashscreen/NESsplashscreen.png | height = 170px ]]
-[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/polystation/polystationWarp.png | height = 170px ]]
+[[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/polystation/polystation.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/retropie2015-blue/splashscreen.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/retropie2015-blue-4to3/splashscreen.png | height = 170px ]]
 [[ https://raw.githubusercontent.com/sur0x/retropiesplashscreen/master/splashscreens/retropie2015-bw/splashscreen.png | height = 170px ]]
